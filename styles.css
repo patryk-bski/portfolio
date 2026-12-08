@@ -589,8 +589,8 @@ button.row__link { width: 100%; background: none; border: 0; color: inherit; fon
 }
 .has-cursor .cats__btn, .has-cursor .gitem { cursor: none; }
 @media (max-width: 560px) {
-  .cats { display: flex; width: 100%; }
-  .cats__btn { flex: 1 1 auto; justify-content: center; padding: 0.6rem 0.4rem; font-size: 0.8125rem; }
+  .cats { display: flex; flex-wrap: nowrap; width: 100%; }
+  .cats__btn { flex: 1 1 auto; justify-content: center; padding: 0.6rem 0.4rem; font-size: 0.8125rem; white-space: nowrap; }
   .cats__n { display: none; }
 }
 
@@ -675,6 +675,10 @@ button.row__link { width: 100%; background: none; border: 0; color: inherit; fon
 /* Thumbnail injected for touch screens */
 .row__thumb { grid-column: 1 / -1; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; margin-top: 0.75rem; }
 .row__thumb .cover { position: relative; height: 100%; }
+/* touch tablets: keep the image under the title and at a sensible size */
+@media (min-width: 701px) {
+  .row__thumb { grid-column: 2 / 4; width: min(100%, 34rem); margin-top: 0.25rem; }
+}
 
 @media (max-width: 700px) {
   .row__link { grid-template-columns: 2.25rem 1fr; gap: 0.25rem 0.75rem; }
@@ -817,7 +821,13 @@ button.row__link { width: 100%; background: none; border: 0; color: inherit; fon
 .quote figcaption span { color: var(--muted); }
 .quotes__progress { margin-top: 3rem; height: 1px; background: var(--line); overflow: hidden; }
 .quotes__progress i { display: block; height: 100%; background: var(--fg); transform-origin: left; transform: scaleX(0); }
-@media (max-width: 560px) { .caps { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  /* one column: compact rows, number beside the title like the project list */
+  .caps { grid-template-columns: 1fr; row-gap: 0; }
+  .cap { display: grid; grid-template-columns: 2.25rem 1fr; align-items: baseline; padding: 1.4rem 0; }
+  .cap:last-child { border-bottom: 1px solid var(--line); }
+  .cap h3 { margin: 0; line-height: 1.1; }
+}
 
 /* ==========================================================================
    Contact / footer
