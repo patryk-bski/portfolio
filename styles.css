@@ -696,7 +696,10 @@ button.row__link { width: 100%; background: none; border: 0; color: inherit; fon
   visibility: hidden; /* GSAP places, scales and reveals it */
   will-change: transform;
 }
-.preview__strip { height: 100%; }
+.preview__strip { position: relative; height: 100%; }
+/* covers are stacked; only the current one (and the one leaving) is ever shown */
+.preview__strip > .cover { position: absolute; inset: 0; }
+.preview__strip > .cover + .cover { visibility: hidden; }
 @media (hover: none), (pointer: coarse) { .preview { display: none; } }
 
 /* ==========================================================================
