@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dart — Case study | Patryk Borkowski</title>
+  <meta name="description" content="Dart: a calm workspace for clinicians, from agenda to billing. A design and front-end prototype built with React and Claude Code." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dart — Case study | Patryk Borkowski" />
+  <meta property="og:description" content="Dart: a calm workspace for clinicians, from agenda to billing. A design and front-end prototype built with React and Claude Code." />
+  <meta name="twitter:card" content="summary" />
+  <noscript><style>.loader,.curtain,.cursor,.island__sec,.copy,.quotes__ctrl,.tabs__list,.hero__canvas{display:none!important}.acc__panel{height:auto!important;visibility:visible!important}.tabs__panel{grid-area:auto!important;opacity:1!important;visibility:visible!important;margin-bottom:3rem}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <div class="loader loader--quick" aria-hidden="true">
+    <div class="loader__inner"><span class="loader__title"><em>Dart</em></span></div>
+  </div>
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__brand" data-magnetic>Patryk Borkowski<sup>®</sup></a>
+  </header>
+
+  <!-- Bottom navigation island: always on screen, shows where you are -->
+  <nav class="island island--case" aria-label="Main">
+    <span class="island__pill" aria-hidden="true"></span>
+    <a href="../index.html" class="island__item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z" /></svg><span>Home</span></a>
+    <a href="../index.html#work" class="island__item" data-spy="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></svg><span>Work</span></a>
+    <div class="island__sec">
+      <button type="button" class="island__toggle" aria-expanded="false" aria-controls="island-menu">
+        <span class="island__count"><span data-sec-n>07</span> sections</span>
+        <span class="island__label"><span data-sec-name>Intro</span><svg class="island__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6" /></svg></span>
+        <span class="sr-only">, open the list of sections</span>
+      </button>
+      <div class="island__menu" id="island-menu">
+        <p class="island__menu-title">Dart</p>
+        <ol>
+          <li><a href="#overview" class="island__link"><span>01</span>Overview</a></li>
+          <li><a href="#walkthrough" class="island__link"><span>02</span>Walkthrough</a></li>
+          <li><a href="#decisions" class="island__link"><span>03</span>Key decisions</a></li>
+          <li><a href="#undo" class="island__link"><span>04</span>Undo, not pop-ups</a></li>
+          <li><a href="#a11y" class="island__link"><span>05</span>Accessibility</a></li>
+          <li><a href="#screens" class="island__link"><span>06</span>More screens</a></li>
+          <li><a href="#behind" class="island__link"><span>07</span>Behind the prototype</a></li>
+        </ol>
+      </div>
+    </div>
+    <a href="#contact" class="island__item" data-spy="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg><span>Contact</span></a>
+  </nav>
+
+  <main id="top">
+    <section class="cs-hero">
+      <div class="cs-hero__top">
+        <a href="../index.html#work" class="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" /></svg>All projects</a>
+      </div>
+      <p class="cs-title" aria-hidden="true">
+        <span class="line"><span><em>Dart.</em></span></span>
+      </p>
+      <div class="cs-lede">
+        <h1>Dart: a calm workspace for clinicians, from agenda to billing</h1>
+        <div>
+          <p>Dart is a design and front-end prototype of the software a general practitioner works in all day: agenda, inbox, patient records, billing and reports in one place. It’s built to feel quiet and fast, to show dense information without feeling crowded, and to hold up next to the best tools outside healthcare. All patients, clinicians and results are fictional.</p>
+          <div class="cs-actions">
+            <a href="https://dart-clinic.vercel.app/" class="btn btn--solid" target="_blank" rel="noopener">Try the live demo ↗</a>
+            <a href="https://github.com/patryk-bski/dart-clinic" class="btn" target="_blank" rel="noopener">View the code on GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>UX/UI design and front-end prototype</dd></div>
+        <div><dt>Type</dt><dd>Personal project</dd></div>
+        <div><dt>Built with</dt><dd>React, TypeScript, Tailwind CSS, Motion</dd></div>
+        <div><dt>Development</dt><dd>Coded with Claude Code, one pull request per change</dd></div>
+      </dl>
+    </section>
+
+    <figure class="cs-media">
+      <div class="cs-media__inner">
+        <img src="../assets/img/wmFktmCibmoY2yGC2jZvCTJnhs.webp" width="2198" height="1146" alt="Dart agenda in day view, with appointments, statuses and the sidebar." />
+      </div>
+      <figcaption>The agenda in day view, with statuses and the sidebar.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+
+      <div class="cs-content">
+        <!-- 01 -->
+        <section class="cs-section" id="overview">
+          <h2 class="cs-h2" data-reveal>The software a GP works in <em>all day</em></h2>
+          <div class="prose" data-reveal><p>Many health tools lean on “hospital blue”. Dart goes for a calm, neutral look instead.</p></div>
+          <div class="stats" data-reveal style="margin-top:clamp(2.5rem,5vw,4rem)">
+            <div class="stat"><b><span data-to="8">8</span></b><span>screens, from Agenda to Settings</span></div>
+            <div class="stat"><b>Ctrl<em>+</em>K</b><span>to reach any patient, invoice or screen</span></div>
+            <div class="stat"><b><em>Undo</em></b><span>instead of confirmation pop-ups</span></div>
+          </div>
+          <div class="cards">
+            <article class="card" data-reveal><span class="card__n">01</span><h4>Calm over clever</h4><p>Warm off-white, near-black text and thin dividers, easy on the eyes.</p></article>
+            <article class="card" data-reveal style="--d:.08s"><span class="card__n">02</span><h4>Dense, not crowded</h4><p>Lists you can scan, with aligned columns.</p></article>
+            <article class="card" data-reveal style="--d:.16s"><span class="card__n">03</span><h4>The patient at the center</h4><p>Every screen leads back to the patient record.</p></article>
+          </div>
+          <div class="goal" data-reveal>
+            <p><em>The goal:</em> a clinical tool that feels quiet and fast, and holds up next to the best software outside healthcare.</p>
+          </div>
+        </section>
+
+        <!-- 02 -->
+        <section class="cs-section" id="walkthrough">
+          <h2 class="cs-h2" data-reveal>A walk through Dart, with the <em>demo’s own data</em></h2>
+          <div class="prose" data-reveal><p>Dr. Anna Lewis is the fictional GP in the demo. Following her through the screens shows how they connect.</p></div>
+          <div class="tabs" data-tabs data-reveal>
+            <div class="tabs__list" role="tablist" aria-label="Walkthrough steps">
+              <span class="tabs__pill" aria-hidden="true"></span>
+              <button class="tabs__btn" role="tab" aria-selected="true">Agenda</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">Patient record</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">Inbox</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">Billing</button>
+            </div>
+            <div class="tabs__panels">
+              <div class="tabs__panel is-active" role="tabpanel">
+                <div><h3 class="cs-h3">Check the day</h3><div class="prose"><p>The Agenda shows 10 appointments: 7 confirmed, 2 waiting and 1 cancelled. Each status has a label and an icon, not only a color.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/wmFktmCibmoY2yGC2jZvCTJnhs.webp" width="2198" height="1146" loading="lazy" alt="Dart agenda in day view, with appointments, statuses and the sidebar." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">Prepare a review</h3><div class="prose"><p>Aisha Rahman is booked for a blood test review at 09:30. Her name in the Agenda opens her record, and her full blood count is in the Inbox: platelets at 412, above the 150–400 range, flagged high.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/HKi57WKtSBsxuoSYMqB3yf3d2U.png" width="2198" height="1146" loading="lazy" alt="Patient record with appointments, clinical notes, past visits, messages and invoices." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">Answer the inbox</h3><div class="prose"><p>Grace Okafor asks whether to take her new tablets with food. A reply goes out straight away, a short note offers Undo, and the Sent tab keeps everything that was sent.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/IyLxOVBTvq18Ef10SVuwPujCgY.png" width="2198" height="1146" loading="lazy" alt="Inbox with patient messages, lab results and referral letters, filtered by kind." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">Follow up on payments</h3><div class="prose"><p>Billing shows €210 overdue across 3 invoices. A payment reminder is one action away, and the invoice list can be filtered to overdue only.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/OnouNMGdrEfPV0ACbHZZaHw5X0.png" width="2198" height="1146" loading="lazy" alt="Billing screen with totals and an invoice table filtered by status." /></div></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 -->
+        <section class="cs-section" id="decisions">
+          <h2 class="cs-h2" data-reveal>Five decisions shaped how Dart <em>looks and works</em></h2>
+          <div class="acc" data-acc data-reveal>
+            <div class="acc__item is-open">
+              <button class="acc__btn" type="button" aria-expanded="true"><span class="acc__n">01</span><span class="acc__t">Near-black for primary actions</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Dart uses near-black (#181818) for primary actions, like Book appointment or New invoice, so the interface feels confident and neutral.</p>
+                  <div class="callout"><b>Why</b><p>Warm off-white backgrounds, near-black text, thin dividers and no heavy shadows keep it easy on the eyes. Color is saved for meaning.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/nbLPNDq6cNuowfXgl3r3ePzPUE.png" width="2198" height="1146" loading="lazy" alt="Patients table with name, age and last visit, sortable and searchable." /></div><figcaption class="cap-line">The patients list: near-black for actions, and color only where it carries meaning.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">02</span><span class="acc__t">Color means status, never decoration</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Green, amber and red are reserved for appointment status and flagged lab values. Everything else stays neutral.</p>
+                  <div class="callout"><b>Why</b><p>Status is never shown by color alone: every badge and filter also has a label or an icon.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/IyLxOVBTvq18Ef10SVuwPujCgY.png" width="2198" height="1146" loading="lazy" alt="Inbox with patient messages, lab results and referral letters, filtered by kind." /></div><figcaption class="cap-line">The inbox, where out-of-range lab values are flagged.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">03</span><span class="acc__t">Rows, not cards</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Appointments, patients and invoices are lists you scan, so they’re shown as rows with aligned columns, like the invoices in Billing.</p>
+                  <div class="callout"><b>Why</b><p>Cards would fit fewer items on screen and make comparing harder.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/OnouNMGdrEfPV0ACbHZZaHw5X0.png" width="2198" height="1146" loading="lazy" alt="Billing screen with totals and an invoice table filtered by status." /></div><figcaption class="cap-line">Billing: one invoice per row, with patient, service, date, amount and status in aligned columns.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">04</span><span class="acc__t">The patient is the center</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Every screen leads back to the patient record, and the record pulls in what the other screens hold: appointments, messages, results and invoices. Two patients can’t share a name, and renaming one keeps every appointment, message and invoice linked.</p>
+                  <div class="callout"><b>Why</b><p>A clinician shouldn’t have to visit four screens to prepare for one consultation.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/HKi57WKtSBsxuoSYMqB3yf3d2U.png" width="2198" height="1146" loading="lazy" alt="Patient record with appointments, clinical notes, past visits, messages and invoices." /></div><figcaption class="cap-line">The patient record: last visit, next appointment and balance at the top.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">05</span><span class="acc__t">Keyboard first</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Ctrl+K (⌘K on a Mac) reaches any patient, appointment, invoice or screen from anywhere. Accents and word order don’t matter, and search works entirely from the keyboard.</p>
+                  <div class="callout"><b>Easy to learn</b><p>The shortcut is printed on the sidebar’s search box, so people learn it while using the mouse.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/XJe1jtoxklcIcArLzjEnM0Cf0I.png" width="2198" height="1146" loading="lazy" alt="Search palette open over the agenda, listing patients, appointments and actions." /></div><figcaption class="cap-line">Search everything, open over the agenda.</figcaption></figure>
+              </div></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 -->
+        <section class="cs-section cs-section--invert" id="undo">
+          <h2 class="cs-h2" data-reveal>Undo instead of <em>“Are you sure?”</em></h2>
+          <div class="prose" data-reveal>
+            <p>Booking, saving, sending and adding happen straight away, then offer Undo for a few seconds. A confirmation question slows down every action to guard against the rare mistake.</p>
+            <p>Undo keeps the everyday path fast and still makes mistakes easy to fix. Each change confirms with a short note at the bottom of the screen, and Undo puts things back exactly as they were.</p>
+          </div>
+          <div data-reveal>
+            <blockquote class="pull">Deleting is the one action that asks before it happens, because it’s the one people <em>regret most.</em></blockquote>
+            <p>The one exception to “no pop-ups”, by design.</p>
+          </div>
+        </section>
+
+        <!-- 05 -->
+        <section class="cs-section" id="a11y">
+          <h2 class="cs-h2" data-reveal>Accessible by default, built on <em>tokens</em></h2>
+          <div class="prose" data-reveal><p>Colors and the font are defined once as design tokens, so the whole look can change with a single edit. Accessibility is built in by default.</p></div>
+          <div class="cards cards--4">
+            <article class="card" data-reveal><span class="card__n">AA</span><h4>WCAG AA contrast</h4><p>All text meets 4.5:1, and fields and icons meet 3:1.</p></article>
+            <article class="card" data-reveal style="--d:.06s"><span class="card__n">⌨</span><h4>Keyboard ready</h4><p>Every action works with the keyboard, with a visible focus ring.</p></article>
+            <article class="card" data-reveal style="--d:.12s"><span class="card__n">▦</span><h4>Charts as tables</h4><p>Every chart can be switched to a table.</p></article>
+            <article class="card" data-reveal style="--d:.18s"><span class="card__n">◐</span><h4>Reduced motion</h4><p>Animations are reduced for people who turn them off in their system settings.</p></article>
+          </div>
+        </section>
+
+        <!-- 06 -->
+        <section class="cs-section" id="screens">
+          <h2 class="cs-h2" data-reveal>More <em>screens</em></h2>
+          <div class="gallery">
+            <figure class="g-3" data-reveal><div class="shot"><img src="../assets/img/OSkS4qT7Y57C6SXQe6mnBhXSfk.png" width="2198" height="1146" loading="lazy" alt="Weekly reports with revenue, appointments per day, no-shows and busiest hours." /></div><figcaption class="cap-line">Reports: any week at a glance, and every chart can switch to a table.</figcaption></figure>
+            <figure class="g-3" data-reveal style="--d:.08s"><div class="shot"><img src="../assets/img/fJHMXizIkH6Pb7IvcgF53uZTP7U.png" width="2198" height="1146" loading="lazy" alt="Settings with clinician details, working hours and appointment length." /></div><figcaption class="cap-line">Settings: changes only apply on Save, and can be discarded.</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- 07 -->
+        <section class="cs-section" id="behind">
+          <h2 class="cs-h2" data-reveal>Behind the <em>prototype</em></h2>
+          <div class="learned">
+            <div data-reveal><h4>Built with</h4><p>React and TypeScript with Vite, Tailwind CSS with custom design tokens, Lucide icons and Motion. Designed by me and coded with the help of Claude Code, with every change on its own branch and pull request.</p></div>
+            <div data-reveal style="--d:.08s"><h4>Limitations</h4><p>Dart is a front-end prototype. Bookings, edits, messages and invoices are kept only until the page reloads (settings are the exception), and no messages, reminders or payments are actually sent. A real version would need a backend, authentication and proper handling of patient data.</p></div>
+            <div data-reveal style="--d:.16s"><h4>What’s next</h4><p>A layout for phones and small screens, with a collapsible sidebar and lists that stack into cards, and a way to reset the demo data from Settings.</p></div>
+          </div>
+          <div class="cs-actions" data-reveal style="margin-top:2.5rem">
+            <a href="https://dart-clinic.vercel.app/" class="btn btn--solid" target="_blank" rel="noopener">Try the live demo ↗</a>
+            <a href="https://github.com/patryk-bski/dart-clinic" class="btn" target="_blank" rel="noopener">View the code on GitHub ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <a href="capafix.html" class="next">
+      <span class="next__label">Next case study</span>
+      <span class="next__title">Capafix <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" /></svg></span>
+      <span class="next__sub">The industrial platform for safety, quality and continuous improvement</span>
+      <span class="next__img" aria-hidden="true"><img src="../assets/img/cover-capafix.webp" width="960" height="726" alt="" loading="lazy" style="object-position: center" /></span>
+    </a>
+  </main>
+
+  <footer class="contact contact--compact" id="contact">
+    <h2 class="contact__title" data-reveal>Let’s <em>talk.</em></h2>
+    <a href="mailto:patryk.bski@gmail.com" class="cta" data-magnetic data-cursor-hide><span class="cta__inner">Get in<br />touch</span></a>
+    <div class="contact__mail" data-reveal>
+      <a href="mailto:patryk.bski@gmail.com" class="mail" data-cursor-dot>patryk.bski@gmail.com</a>
+      <button type="button" class="copy" data-copy="patryk.bski@gmail.com">Copy</button>
+    </div>
+    <div class="foot">
+      <span>© 2026 Patryk Borkowski</span>
+      <span class="foot__time">Belgium, local time <span data-clock>--:--</span></span>
+      <nav class="foot__social" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/patryk-borkowski-234805267/" class="roll" target="_blank" rel="noopener"><span data-text="LinkedIn">LinkedIn</span></a>
+        <a href="https://github.com/patryk-bski" class="roll" target="_blank" rel="noopener"><span data-text="GitHub">GitHub</span></a>
+        <a href="../assets/docs/Patryk-Borkowski-CV.pdf" class="roll" target="_blank" rel="noopener"><span data-text="CV">CV</span></a>
+      </nav>
+      <a href="#top" class="roll foot__top"><span data-text="Back to top ↑">Back to top ↑</span></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js" defer></script>
+    <script src="../main.js" defer></script>
+  <script src="../case.js" defer></script>
+</body>
+</html>

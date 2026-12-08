@@ -1,0 +1,8 @@
+﻿# local tooling and notes, not part of the site
+.claude/
+UX-AUDIT.md
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

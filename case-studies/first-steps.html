@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>First Steps — Case study | Patryk Borkowski</title>
+  <meta name="description" content="First Steps: a gamified onboarding app that puts everything a new hire needs in one place, with less repetitive work for HR." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="First Steps — Case study | Patryk Borkowski" />
+  <meta property="og:description" content="First Steps: a gamified onboarding app that puts everything a new hire needs in one place, with less repetitive work for HR." />
+  <meta name="twitter:card" content="summary" />
+  <noscript><style>.loader,.curtain,.cursor,.island__sec,.copy,.quotes__ctrl,.tabs__list,.hero__canvas{display:none!important}.acc__panel{height:auto!important;visibility:visible!important}.tabs__panel{grid-area:auto!important;opacity:1!important;visibility:visible!important;margin-bottom:3rem}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <div class="loader loader--quick" aria-hidden="true">
+    <div class="loader__inner"><span class="loader__title">First <em>Steps</em></span></div>
+  </div>
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__brand" data-magnetic>Patryk Borkowski<sup>®</sup></a>
+  </header>
+
+  <!-- Bottom navigation island: always on screen, shows where you are -->
+  <nav class="island island--case" aria-label="Main">
+    <span class="island__pill" aria-hidden="true"></span>
+    <a href="../index.html" class="island__item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z" /></svg><span>Home</span></a>
+    <a href="../index.html#work" class="island__item" data-spy="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></svg><span>Work</span></a>
+    <div class="island__sec">
+      <button type="button" class="island__toggle" aria-expanded="false" aria-controls="island-menu">
+        <span class="island__count"><span data-sec-n>07</span> sections</span>
+        <span class="island__label"><span data-sec-name>Intro</span><svg class="island__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6" /></svg></span>
+        <span class="sr-only">, open the list of sections</span>
+      </button>
+      <div class="island__menu" id="island-menu">
+        <p class="island__menu-title">First Steps</p>
+        <ol>
+          <li><a href="#problem" class="island__link"><span>01</span>The problem</a></li>
+          <li><a href="#decisions" class="island__link"><span>02</span>Key decisions</a></li>
+          <li><a href="#testing" class="island__link"><span>03</span>Testing</a></li>
+          <li><a href="#states" class="island__link"><span>04</span>Every state</a></li>
+          <li><a href="#system" class="island__link"><span>05</span>Design system</a></li>
+          <li><a href="#final" class="island__link"><span>06</span>Final design</a></li>
+          <li><a href="#learned" class="island__link"><span>07</span>What I learned</a></li>
+        </ol>
+      </div>
+    </div>
+    <a href="#contact" class="island__item" data-spy="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg><span>Contact</span></a>
+  </nav>
+
+  <main id="top">
+    <section class="cs-hero">
+      <div class="cs-hero__top">
+        <a href="../index.html#work" class="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" /></svg>All projects</a>
+      </div>
+      <p class="cs-title" aria-hidden="true">
+        <span class="line"><span>First</span></span>
+        <span class="line"><span><em>Steps.</em></span></span>
+      </p>
+      <div class="cs-lede">
+        <h1>Automating onboarding at Daypix: one place for new hires, less repetitive work for HR</h1>
+        <p>First Steps is the onboarding app for new hires, HR and managers at Daypix Belgium. It puts everything a new hire needs in one place, so nobody has to repeat the same sessions or answer the same emails. The company name has been changed to protect client confidentiality.</p>
+      </div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>Research, UX, UI, design system, branding</dd></div>
+        <div><dt>Team</dt><dd>HR team of 8, department managers and employees, 2 developers</dd></div>
+        <div><dt>Timeline</dt><dd>4 weeks</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Figma Make, Adobe suite, AI image tools for illustrations</dd></div>
+      </dl>
+    </section>
+
+    <figure class="cs-media">
+      <div class="cs-media__inner">
+        <img src="../assets/img/vpa99pTjau8SQjIH7UDl6nipg.webp" width="1440" height="1024" alt="First Steps employee home: next lesson, overall progress, remaining lessons and the weekly leaderboard." />
+      </div>
+      <figcaption>The employee home: next lesson, progress and the weekly leaderboard.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+
+      <div class="cs-content">
+        <!-- 01 -->
+        <section class="cs-section" id="problem">
+          <h2 class="cs-h2" data-reveal>Onboarding ate HR’s time, and answers were scattered <em>everywhere</em></h2>
+          <div class="prose" data-reveal>
+            <p>Every new hire got a stack of documents, sat through onboarding sessions with each department that could last up to 2 hours, and had a buddy for their first 4 weeks. Questions about benefits or company policy went to HR by email and could take days to answer. When a policy changed, HR sent another email, and not everyone read it.</p>
+            <p>HR and managers repeated the same sessions for every new hire and answered the same questions every week. Employees said onboarding felt rough, with information buried in slides, documents and a huge SharePoint. HR had been asking for an app for a while.</p>
+          </div>
+          <div class="cards">
+            <article class="card" data-reveal><span class="card__n">01</span><h4>Up to 2 hours per department</h4><p>Every new hire sat through the same sessions with each department.</p></article>
+            <article class="card" data-reveal style="--d:.08s"><span class="card__n">02</span><h4>Days to get an answer</h4><p>Questions about benefits or policy went to HR by email.</p></article>
+            <article class="card" data-reveal style="--d:.16s"><span class="card__n">03</span><h4>Information everywhere</h4><p>Slides, documents and a huge SharePoint, plus policy updates not everyone read.</p></article>
+          </div>
+          <div class="goal" data-reveal>
+            <p><em>The goal:</em> one place where new hires find everything and get up to speed faster, without depending on HR, their manager or their buddy for every answer.</p>
+          </div>
+        </section>
+
+        <!-- 02 -->
+        <section class="cs-section" id="decisions">
+          <h2 class="cs-h2" data-reveal>Five decisions shaped v1, each with a <em>trade-off</em></h2>
+          <div class="acc" data-acc data-reveal>
+            <div class="acc__item is-open">
+              <button class="acc__btn" type="button" aria-expanded="true"><span class="acc__n">01</span><span class="acc__t">Keeping rewards inside the app for v1</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>HR wanted lessons to read, watch or listen to, quizzes, admin tools, an AI chatbot, and gamification tied to real-world rewards like badges and titles shown in the office. Their worry: without another person, new hires wouldn’t stay motivated to finish. Four weeks couldn’t cover all of it, so I scoped v1 to in-app progression and kept real-world rewards for later, if tracking and interviews at the start, middle and end of onboarding showed they were needed.</p>
+                  <div class="callout"><b>Trade-off</b><p>A smaller reward system at launch, in exchange for shipping on time and testing whether in-app progression was enough.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/qoxIonipXUCscU3VIY1IhVDU5SU.png" width="604" height="430" loading="lazy" alt="Low-fidelity wireframe of the new hire home screen." /></div><figcaption class="cap-line">The first wireframe of the new hire’s home screen.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">02</span><span class="acc__t">One place to start, one path to follow</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Instead of a stack of documents, each new hire gets a home screen with their next lesson, overall progress and a message of the day from HR, plus a path that lays out every lesson in order with its length and reward.</p>
+                  <div class="callout"><b>Trade-off</b><p>A set order removes some freedom to jump around. In someone’s first weeks, knowing what to do next mattered more than choice.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/vLXYjZWlrFV6PWlD1DyWyW3rghw.webp" width="1440" height="1024" loading="lazy" alt="My path screen with lessons in order, their length and rewards." /></div><figcaption class="cap-line">Each department gets its own path, with lessons in order.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">03</span><span class="acc__t">Rewards tied to finishing real content</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>To keep people going without someone beside them, every finished lesson gives XP toward the next level, some unlock an achievement or a title, and a streak and leaderboard sit on the home screen. Each lesson ends with a short quiz, with a second chance on wrong answers.</p>
+                  <div class="callout"><b>Trade-off</b><p>More elements on every screen, so level, streak and achievements share one compact bar at the top.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/jcFAyUx8xPANYpzEYrd6QfH0Xk.webp" width="1440" height="1024" loading="lazy" alt="Lesson complete screen with XP, level progress and an unlocked achievement." /></div><figcaption class="cap-line">Finishing a lesson levels you up and unlocks its achievement.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">04</span><span class="acc__t">Letting HR build paths with AI</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>Most of the content already existed in documents and slides. HR and managers upload their resources, describe what a path should cover, and AI drafts the lessons and quizzes. They can also build everything by hand.</p>
+                  <div class="callout"><b>Trade-off</b><p>AI drafts are never published straight away. HR reviews and edits every path first, which takes a bit longer but keeps the content accurate.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/CFEBAe97CPPMK5tcwjuSxmJN0hg.webp" width="1440" height="1024" loading="lazy" alt="AI-drafted path with eight lessons, five marked as reviewed." /></div><figcaption class="cap-line">An AI-drafted path, ready for HR to review before publishing.</figcaption></figure>
+              </div></div></div>
+            </div>
+            <div class="acc__item">
+              <button class="acc__btn" type="button" aria-expanded="false"><span class="acc__n">05</span><span class="acc__t">Showing HR who needs help</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel"><div class="acc__inner"><div class="acc__content">
+                <div class="prose">
+                  <p>HR had no view of who was progressing. Their home screen shows completion for every new hire, which paths new hires finish most and how long they take, plus a library of the documents behind each lesson.</p>
+                  <div class="callout"><b>Trade-off</b><p>A denser screen, in exchange for HR spotting who’s stuck without checking in with each new hire.</p></div>
+                </div>
+                <figure><div class="shot"><img src="../assets/img/v9ZDAtpw20VlKBth6btOm4ZT0uE.png" width="604" height="430" loading="lazy" alt="HR home with statistics, path completion, employee tracking and the library." /></div><figcaption class="cap-line">The HR home: progress per new hire, path completion and the document library.</figcaption></figure>
+              </div></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 -->
+        <section class="cs-section cs-section--invert" id="testing">
+          <h2 class="cs-h2" data-reveal>Testing changed my mind on the <em>chatbot</em></h2>
+          <div class="prose" data-reveal>
+            <p>My first version replaced emailing HR with a chatbot. In tests with new hires, onboarded employees and HR, people liked it, but some still wanted a person.</p>
+            <p>So the chatbot stays the first stop. If its answer isn’t enough, the conversation switches to a direct message with HR, who reply within minutes.</p>
+          </div>
+          <figure data-reveal style="margin-top:2.5rem"><div class="shot"><img src="../assets/img/7fb2FBjFzclhlJeJYZQ0hhds.png" width="1072" height="262" loading="lazy" alt="Chatbot flow: the new hire asks the AI assistant; if they get an answer the conversation ends, if not it switches to a direct message with HR." /></div><figcaption class="cap-line">The updated chatbot flow after testing.</figcaption></figure>
+          <div class="split" style="margin-top:1rem">
+            <div data-reveal>
+              <blockquote class="pull">“The chatbot might not know <em>everything</em> at all times.”</blockquote>
+              <p>A participant during testing. Their worry led to the handoff shown here.</p>
+            </div>
+            <figure data-reveal style="margin-top:2rem"><div class="shot"><img src="../assets/img/F1B6ROJtUdNU6yEuKGRaO0s9nhE.webp" width="1440" height="1024" loading="lazy" alt="Chat panel where the AI assistant passes the conversation to Letitia from HR, who answers the question." /></div><figcaption class="cap-line">In the app, the AI answers first. When it can’t, HR joins the same conversation.</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- 04 -->
+        <section class="cs-section" id="states">
+          <h2 class="cs-h2" data-reveal>Designing for <em>every state</em></h2>
+          <div class="prose" data-reveal><p>Onboarding isn’t always the happy path. Day one, a wrong answer, AI still working and an empty library each got their own screen, so nobody hits a dead end.</p></div>
+          <div class="tabs" data-tabs data-reveal>
+            <div class="tabs__list" role="tablist" aria-label="Screen states">
+              <span class="tabs__pill" aria-hidden="true"></span>
+              <button class="tabs__btn" role="tab" aria-selected="true">Day one</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">Second chance</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">AI drafting</button>
+              <button class="tabs__btn" role="tab" aria-selected="false">Empty library</button>
+            </div>
+            <div class="tabs__panels">
+              <div class="tabs__panel is-active" role="tabpanel">
+                <div><h3 class="cs-h3">Day one</h3><div class="prose"><p>Nothing is done yet, so the leaderboard explains how to join it.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/7obrmMVYNdCL14Z4nW1mAVuDe4c.webp" width="1440" height="1024" loading="lazy" alt="Employee home on day one with 0% progress and an empty leaderboard." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">Second chance</h3><div class="prose"><p>A wrong answer gets a hint and one more try, not a fail.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/iXHqgB7ymGGF6PWD24gYo7pZ88.png" width="524" height="372" loading="lazy" alt="Quiz with a wrong answer, a hint and a Try again button." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">AI still drafting</h3><div class="prose"><p>HR can review each lesson as soon as it’s ready.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/zjIt9APbRfp4ZdQlo6vlNbJJwA.webp" width="1440" height="1024" loading="lazy" alt="AI-drafted path at 45%, with three drafted lessons and five placeholders." /></div></figure>
+              </div>
+              <div class="tabs__panel" role="tabpanel">
+                <div><h3 class="cs-h3">Empty library</h3><div class="prose"><p>It suggests the documents HR already has, so they can start fast.</p></div></div>
+                <figure><div class="shot"><img src="../assets/img/nd6OB0rFyvzkq2uwSuwferzmJs.png" width="524" height="372" loading="lazy" alt="Empty library with a penguin holding an empty box and upload buttons." /></div></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05 -->
+        <section class="cs-section" id="system">
+          <h2 class="cs-h2" data-reveal>A small design system, built to be <em>accessible</em></h2>
+          <div class="prose" data-reveal><p>One set of components keeps every screen consistent: lesson cards in three types with their states, buttons, chips and 40 icons, all built on color and spacing variables.</p></div>
+          <figure data-reveal style="margin-top:2.5rem"><div class="shot"><img src="../assets/img/03aaztRHWlCsQwFANd4M2NBgY.webp" width="1600" height="546" loading="lazy" alt="Component overview: lesson cards in done, up next, locked and AI draft states, buttons, chips, icon buttons and the icon set." /></div></figure>
+          <div class="cards cards--4">
+            <article class="card" data-reveal><span class="card__n">AA</span><h4>WCAG AA contrast</h4><p>Text meets 4.5:1 and icons 3:1 against their background.</p></article>
+            <article class="card" data-reveal style="--d:.06s"><span class="card__n">32px</span><h4>Comfortable targets</h4><p>Buttons and links are at least 32px, above the 24px minimum.</p></article>
+            <article class="card" data-reveal style="--d:.12s"><span class="card__n">Tab</span><h4>Keyboard order</h4><p>Every screen has a defined tab order.</p></article>
+            <article class="card" data-reveal style="--d:.18s"><span class="card__n">CC</span><h4>Transcripts</h4><p>Every video lesson comes with a full transcript.</p></article>
+          </div>
+        </section>
+
+        <!-- 06 -->
+        <section class="cs-section" id="final">
+          <h2 class="cs-h2" data-reveal>The final <em>design</em></h2>
+          <div class="gallery">
+            <figure class="g-3" data-reveal><div class="shot"><img src="../assets/img/DUjRRExOJaIMTGXAKxP4brKC1K4.webp" width="1440" height="1024" loading="lazy" alt="Lesson with a video, controls and the transcript below." /></div><figcaption class="cap-line">Lessons come as video or text, always with a transcript.</figcaption></figure>
+            <figure class="g-3" data-reveal style="--d:.08s"><div class="shot"><img src="../assets/img/rE9u2FxFkkHWEUAFZyOGk7w4Xc.png" width="524" height="372" loading="lazy" alt="AI prompt screen where HR describes the path and adds documents." /></div><figcaption class="cap-line">HR describes what a path should cover and adds documents, and AI drafts it.</figcaption></figure>
+            <figure class="g-2" data-reveal><div class="shot"><img src="../assets/img/WIvCR770dgpx0DhTUZxfgYK2mM8.png" width="349" height="248" loading="lazy" alt="Quiz question with four answers, the correct one highlighted." /></div><figcaption class="cap-line">Short quizzes check what was learned.</figcaption></figure>
+            <figure class="g-2" data-reveal style="--d:.06s"><div class="shot"><img src="../assets/img/vWUr3ftizyhMIQXZ1BYBm3BauKA.png" width="349" height="248" loading="lazy" alt="Creation method screen: build a path with AI or manually." /></div><figcaption class="cap-line">HR chooses to build a path with AI or by hand.</figcaption></figure>
+            <figure class="g-2" data-reveal style="--d:.12s"><div class="shot"><img src="../assets/img/IEdziCKNyt8bVQffd3lu74JHSc.webp" width="1440" height="1024" loading="lazy" alt="All lessons library with search, filters and lesson cards." /></div><figcaption class="cap-line">All lessons in one library HR can search and sort.</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- 07 -->
+        <section class="cs-section" id="learned">
+          <h2 class="cs-h2" data-reveal>What I <em>learned</em></h2>
+          <div class="learned">
+            <div data-reveal><h4>Clarity matters more than rewards</h4><p>In testing, people responded first to a clear starting point and visible progress. Gamification only made sense once every reward was tied to finishing real content.</p></div>
+            <div data-reveal style="--d:.08s"><h4>Automation needs a human fallback</h4><p>Testers liked the chatbot, but some still wanted a person. Letting HR join the same conversation is what made them trust it.</p></div>
+            <div data-reveal style="--d:.16s"><h4>What’s next</h4><p>A view for team managers to follow their new hires.</p></div>
+          </div>
+          <h3 class="cs-h3" data-reveal style="margin-top:clamp(3rem,6vw,5rem)">What success looks like</h3>
+          <div class="stats" data-reveal>
+            <div class="stat"><b><span data-to="80">80</span>%<em>+</em></b><span>of new hires finish their path</span></div>
+            <div class="stat"><b><em>−</em><span data-to="50">50</span>%</b><span>HR time spent per new hire</span></div>
+            <div class="stat"><b><em>−</em><span data-to="50">50</span>%</b><span>questions emailed to HR</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <a href="dart.html" class="next">
+      <span class="next__label">Next case study</span>
+      <span class="next__title">Dart <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" /></svg></span>
+      <span class="next__sub">A calm workspace for clinicians</span>
+      <span class="next__img" aria-hidden="true"><img src="../assets/img/cover-dart.webp" width="960" height="723" alt="" loading="lazy" style="object-position: center" /></span>
+    </a>
+  </main>
+
+  <footer class="contact contact--compact" id="contact">
+    <h2 class="contact__title" data-reveal>Let’s <em>talk.</em></h2>
+    <a href="mailto:patryk.bski@gmail.com" class="cta" data-magnetic data-cursor-hide><span class="cta__inner">Get in<br />touch</span></a>
+    <div class="contact__mail" data-reveal>
+      <a href="mailto:patryk.bski@gmail.com" class="mail" data-cursor-dot>patryk.bski@gmail.com</a>
+      <button type="button" class="copy" data-copy="patryk.bski@gmail.com">Copy</button>
+    </div>
+    <div class="foot">
+      <span>© 2026 Patryk Borkowski</span>
+      <span class="foot__time">Belgium, local time <span data-clock>--:--</span></span>
+      <nav class="foot__social" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/patryk-borkowski-234805267/" class="roll" target="_blank" rel="noopener"><span data-text="LinkedIn">LinkedIn</span></a>
+        <a href="https://github.com/patryk-bski" class="roll" target="_blank" rel="noopener"><span data-text="GitHub">GitHub</span></a>
+        <a href="../assets/docs/Patryk-Borkowski-CV.pdf" class="roll" target="_blank" rel="noopener"><span data-text="CV">CV</span></a>
+      </nav>
+      <a href="#top" class="roll foot__top"><span data-text="Back to top ↑">Back to top ↑</span></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js" defer></script>
+    <script src="../main.js" defer></script>
+  <script src="../case.js" defer></script>
+</body>
+</html>
