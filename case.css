@@ -154,6 +154,21 @@
   border-radius: 99px;
   max-width: calc(100% - 2rem);
 }
+/* small screens: the caption sits under the image instead of covering it */
+@media (max-width: 700px) {
+  .cs-media figcaption {
+    position: static;
+    display: block;
+    max-width: none;
+    padding: 0.85rem 1rem 1rem;
+    border-radius: 0;
+    background: #e8e8e8;
+    backdrop-filter: none;
+    color: #555;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+}
 /* NDA project: brand logo on its own colour instead of a screenshot */
 .cs-media--logo .cs-media__inner { background: #01ea5d; }
 .cs-media--logo .cs-media__inner img { width: min(60%, 640px); height: auto; filter: none; border-radius: 0; }
@@ -415,6 +430,12 @@ figure + figure { margin-top: 1.5rem; }
 }
 .tabs__panel.is-active { opacity: 1; visibility: visible; }
 .tabs__panel .cs-h3 { font-size: clamp(1.6rem, 3vw, 2.6rem); }
+/* phones: tabs stay on one line and swipe sideways instead of wrapping */
+@media (max-width: 700px) {
+  .tabs__list { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .tabs__list::-webkit-scrollbar { display: none; }
+  .tabs__btn { flex: none; white-space: nowrap; }
+}
 @media (max-width: 1000px) { .tabs__panel { grid-template-columns: 1fr; } }
 
 /* Stats */

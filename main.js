@@ -635,7 +635,7 @@
   if (catBtns.length) {
     const panels = catBtns.map((b) => document.getElementById(b.getAttribute("aria-controls")));
     const place = (b, animate) => {
-      const to = { x: b.offsetLeft, y: b.offsetTop - catBtns[0].offsetTop, width: b.offsetWidth };
+      const to = { x: b.offsetLeft, y: b.offsetTop - catBtns[0].offsetTop, width: b.offsetWidth, height: b.offsetHeight };
       animate ? A.to(catPill, { ...to, duration: 0.7, ease: "expo.out", overwrite: true }) : A.set(catPill, to);
     };
     const selectCat = (i, focus) => {

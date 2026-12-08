@@ -234,9 +234,16 @@
       b.setAttribute("aria-controls", panels[n].id);
     });
 
+    const clampNum = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
     const placePill = (b, animate) => {
-      const to = { x: b.offsetLeft, y: b.offsetTop - btns[0].offsetTop, width: b.offsetWidth };
-      if (!G) return (pill.style.width = `${to.width}px`), (pill.style.transform = `translate(${to.x}px, ${to.y}px)`);
+      const to = { x: b.offsetLeft, y: b.offsetTop - btns[0].offsetTop, width: b.offsetWidth, height: b.offsetHeight };
+      // on phones the list scrolls sideways: bring the chosen tab into view
+      const list = b.parentElement;
+      if (list.scrollWidth > list.clientWidth + 1) {
+        const left = clampNum(b.offsetLeft - (list.clientWidth - b.offsetWidth) / 2, 0, list.scrollWidth - list.clientWidth);
+        list.scrollTo({ left, behavior: animate ? "smooth" : "auto" });
+      }
+      if (!G) return (pill.style.width = `${to.width}px`), (pill.style.height = `${to.height}px`), (pill.style.transform = `translate(${to.x}px, ${to.y}px)`);
       animate ? G.to(pill, { ...to, duration: 0.65, ease: "expo.out", overwrite: true }) : G.set(pill, to);
     };
 
