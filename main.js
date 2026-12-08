@@ -551,12 +551,40 @@
   let tiltPreview = null;
   let lastPointerMove = 0;
 
+  const covers = hasPreview ? [...strip.children] : [];
+
+  // Show cover `index`. When the card is already visible, the old cover scrolls
+  // out and the new one scrolls in (down the list = upwards, up the list =
+  // downwards). Only those two ever move, so no other project flashes past.
+  const swapCover = (index, animate) => {
+    const next = covers[index];
+    const prev = covers[previewIndex];
+    if (!next) return;
+    G.killTweensOf(covers);
+    covers.forEach((c) => c !== next && c !== prev && G.set(c, { autoAlpha: 0, yPercent: 0, zIndex: 0 }));
+    if (!animate || !prev || prev === next) {
+      if (prev && prev !== next) G.set(prev, { autoAlpha: 0, yPercent: 0, zIndex: 0 });
+      G.set(next, { autoAlpha: 1, yPercent: 0, zIndex: 2 });
+      return;
+    }
+    const dir = index > previewIndex ? 1 : -1;
+    const from = G.getProperty(next, "autoAlpha") > 0 ? G.getProperty(next, "yPercent") : 100 * dir;
+    G.set(prev, { zIndex: 1 });
+    G.fromTo(next, { autoAlpha: 1, yPercent: from, zIndex: 2 }, { yPercent: 0, duration: 0.8, ease: "expo.out" });
+    G.to(prev, {
+      yPercent: -100 * dir,
+      duration: 0.8,
+      ease: "expo.out",
+      onComplete: () => G.set(prev, { autoAlpha: 0, yPercent: 0, zIndex: 0 }),
+    });
+  };
+
   const showPreview = (on, index) => {
     if (!G || !hasPreview) return;
     if (on && index !== previewIndex) {
-      // first appearance jumps to the right cover, later switches slide
-      const vars = { yPercent: -index * 100 };
-      previewOn ? G.to(strip, { ...vars, duration: 0.85, ease: "expo.out", overwrite: true }) : G.set(strip, vars);
+      // first appearance shows the right cover at once, later switches scroll
+      // (also scroll when the card is still shrinking away from the last row)
+      swapCover(index, previewOn || G.getProperty(preview, "scale") > 0.2);
       previewIndex = index;
     }
     if (on === previewOn) return;
@@ -570,6 +598,8 @@
     // no work list on this page
   } else if (finePointer && G) {
     G.set(preview, { visibility: "visible", xPercent: -50, yPercent: -50, x: mouse.x, y: mouse.y, scale: 0 });
+    // load every cover up front so a switch never scrolls in an empty card
+    strip.querySelectorAll("img").forEach((img) => (img.loading = "eager"));
     const px = G.quickTo(preview, "x", { duration: 0.75, ease: "power3" });
     const py = G.quickTo(preview, "y", { duration: 0.75, ease: "power3" });
     tiltPreview = G.quickTo(preview, "rotation", { duration: 0.9, ease: "power3" });
